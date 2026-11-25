@@ -10,7 +10,8 @@
 #   - VERSION badla  ->  users ko "New Version Available" + uski changes dikhengi.
 #   - VERSION wahi, sirf text/changes badle  ->  "New Features Available" + wahi text dikhega.
 
-## v2.1 | 24-Nov-2026
+## v2.1 | 25-Nov-2026
+- Surah Al-Anbiya Story Mode: 20 Parts covering all 112 ayat (Story | Samjho | Lessons), with hadith references from Sahih al-Bukhari and Sahih Muslim.
 - Surah Taha Story Mode: 20 Parts covering all 135 ayat (Story | Samjho | Lessons), including authentic hadith references from Sahih al-Bukhari and Sahih Muslim.
 - Surah Maryam Story Mode: 18 Parts covering all 98 ayat (Story | Samjho | Lessons), including authentic hadith references from Sahih al-Bukhari and Sahih Muslim.
 - Surah Al-Kahf Story Mode: 21 Parts covering all 110 ayat (Story | Samjho | Lessons), including authentic hadith references from Sahih al-Bukhari and Sahih Muslim.
