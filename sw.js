@@ -1,4 +1,4 @@
-const CACHE_NAME = "quran-app-v75";
+const CACHE_NAME = "quran-app-v76";
 
 const ASSETS_TO_CACHE = [
   "./",
@@ -34,6 +34,7 @@ const ASSETS_TO_CACHE = [
   "data/story/020-ta-ha.js",
   "data/story/021-al-anbiya.js",
   "data/story/022-al-hajj.js",
+  "data/story/023-al-muminun.js",
   "manifest.json",
   "whats-new.txt",
   "adhan.min.js",
